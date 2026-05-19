@@ -1,0 +1,74 @@
+# ==========================================
+# DHSM Course Recommender - Git Ignore Rules
+# ==========================================
+
+# --- Python Core ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyd
+.Python
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Reports/docs
+*.pdf
+*.docx
+*.pptx
+
+# --- Virtual Environments ---
+venv/
+.venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+bin/
+lib/
+lib64/
+include/
+share/
+
+# --- Jupyter Notebooks & Checkpoints ---
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# --- IDEs and Editors ---
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+*.swo
+.project
+.pydevproject
+.settings/
+
+# --- Operating System Files ---
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# --- Large Datasets & Machine Learning Artifacts ---
+# Exclude the large raw CSV dataset if needed (often too large for Git)
+# Coursera.csv
+
+# Exclude generated embeddings and caches
+embeddings_cache/
+*.npy
+
+# Exclude generated pickle models and FAISS indexes in the artifacts directory
+# While courses_metadata.csv is smaller, the .pkl and .idx files are generated binary models.
+artifacts/*.pkl
+artifacts/*.idx
+artifacts/fused_emb.npy
+# artifacts/courses_metadata.csv # Keep or ignore depending on whether it needs to be tracked. Usually ignored if generated.

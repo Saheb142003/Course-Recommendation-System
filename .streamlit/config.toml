@@ -1,0 +1,7 @@
+[server]
+fileWatcherType = "none"
+runOnSave = false
+
+[theme]
+base = "dark"
+primaryColor = "#4e8cff"
